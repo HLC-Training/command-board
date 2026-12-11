@@ -93,6 +93,26 @@
   },
   "safetyLog": [
     {
+      "date": "Dec 7, 2026",
+      "shortDesc": "⚠️ Safety Concern — rigging communication, generator lift prep (BLC)",
+      "desc": "Birr Learning Center, Hall H3/9, Dec 7, 2026 (approx. 3:00 PM) — two participants disagreed over instructions and communication responsibility to the crane operator during generator rigging preparation. Crane was stationary, no active lift underway. Instructors intervened; both participants continued training. Independent EHS review requested."
+    },
+    {
+      "date": "Dec 4, 2026",
+      "shortDesc": "🪑 First Aid — student fall from chair (HLC)",
+      "desc": "Houston Learning Center, Dec 4, 2026 — steam turbine student fell from a chair while leaning and pulling it upward. Reported as minor first aid. Final incident details and corrective actions pending."
+    },
+    {
+      "date": "Dec 4, 2026",
+      "shortDesc": "🩹 Minor Injury — trip onto elevated generator platform (HLC)",
+      "desc": "Houston Learning Center, 7A6 Generator Work Area, Dec 4, 2026 — employee tripped stepping onto an elevated generator work platform while carrying a laptop and could not break the fall. Struck right elbow and left shin; minor injuries documented. EHS notified and a safety toolbox talk conducted."
+    },
+    {
+      "date": "Dec 3, 2026",
+      "shortDesc": "🩹 First Aid — leg abrasion, unauthorized stator entry (BLC)",
+      "desc": "Birr Learning Center, Dec 3, 2026 — student entered an unauthorized generator work area without taking part in the required SWAT safety discussion. Foot slipped entering the stator and leg struck a pipe; minor abrasion. First aid given onsite; student returned to training."
+    },
+    {
       "date": "Nov 4, 2026",
       "shortDesc": "⚡ Near Miss — electrical spark under lab table",
       "desc": "Houston Learning Center, Nov 4, 2026 (day shift) — small electrical spark/fire observed under a table, caused by a badly bent outlet with a damaged ground prong. Put out immediately; work stopped and cause investigated. No injury."
