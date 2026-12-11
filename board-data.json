@@ -18,12 +18,12 @@
       "Other": 116
     },
     "safetyRag": "red",
-    "minorIncidents": 0,
-    "ragReason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)",
+    "minorIncidents": 3,
+    "ragReason": "3 minor injuries (Dec 3–4) + 1 safety concern (Dec 7) — I&I rate 1.00 vs 0 plan (Nov)",
     "safetyKPIs": {
       "liveStop": {
-        "value": null,
-        "rag": "amber"
+        "value": 100,
+        "rag": "green"
       },
       "readAcross": {
         "value": 90,
@@ -77,7 +77,7 @@
       "safety": {
         "rag": "red",
         "label": "Safety",
-        "reason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)"
+        "reason": "3 minor injuries (Dec 3–4) + 1 safety concern (Dec 7) — I&I rate 1.00 vs 0 plan (Nov)"
       },
       "actionPlans": {
         "rag": "red",
