@@ -1,29 +1,29 @@
 {
   "meta": {
     "specVersion": "v2.2",
-    "buildDate": "2026-12-03",
-    "weekOf": "Dec 7 – 11, 2026"
+    "buildDate": "2026-12-11",
+    "weekOf": "Dec 14 – 18, 2026"
   },
   "slide1": {
-    "weekOf": "Dec 7 – 11, 2026",
-    "weeklyTotal": 518,
-    "internalStudents": 285,
-    "oeStudents": 233,
-    "internalCourses": 25,
-    "oeCourses": 21,
+    "weekOf": "Dec 14 – 18, 2026",
+    "weeklyTotal": 427,
+    "internalStudents": 265,
+    "oeStudents": 162,
+    "internalCourses": 20,
+    "oeCourses": 14,
     "locationBreakdown": {
-      "HLC": 331,
-      "BLC": 55,
+      "HLC": 269,
+      "BLC": 42,
       "KLC": 0,
-      "Other": 132
+      "Other": 116
     },
     "safetyRag": "red",
     "minorIncidents": 0,
-    "ragReason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Oct)",
+    "ragReason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)",
     "safetyKPIs": {
       "liveStop": {
-        "value": 100,
-        "rag": "green"
+        "value": null,
+        "rag": "amber"
       },
       "readAcross": {
         "value": 90,
@@ -32,7 +32,7 @@
       "iiRate": {
         "value": 1.0,
         "plan": 0.0,
-        "month": "Oct",
+        "month": "Nov",
         "rag": "red"
       }
     },
@@ -41,8 +41,8 @@
         "label": "Post-Training Skill Improvement",
         "ytdValue": 83,
         "ytdRag": "green",
-        "monthLabel": "Oct",
-        "monthValue": 85,
+        "monthLabel": "Nov",
+        "monthValue": 81,
         "monthRag": "green",
         "plan": 70,
         "reverse": false
@@ -51,9 +51,9 @@
         "label": "Timecard On-Time Delivery",
         "ytdValue": 72,
         "ytdRag": "red",
-        "monthLabel": "Oct",
-        "monthValue": 88,
-        "monthRag": "amber",
+        "monthLabel": "Nov",
+        "monthValue": 92,
+        "monthRag": "green",
         "plan": 92,
         "reverse": false
       },
@@ -61,9 +61,9 @@
         "label": "Fully Loaded & Qualified Instructors (FLIQ)",
         "ytdValue": 29,
         "ytdRag": "amber",
-        "monthLabel": "Oct",
-        "monthValue": 13,
-        "monthRag": "green",
+        "monthLabel": "Nov",
+        "monthValue": 29,
+        "monthRag": "amber",
         "plan": 15,
         "reverse": true
       }
@@ -72,17 +72,17 @@
       "bowler": {
         "rag": "amber",
         "label": "Bowler KPIs",
-        "reason": "Timecard Oct 88% vs 92% plan"
+        "reason": "FLIQ Nov 29% vs 15% plan"
       },
       "safety": {
         "rag": "red",
         "label": "Safety",
-        "reason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Oct)"
+        "reason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)"
       },
       "actionPlans": {
         "rag": "red",
         "label": "Action Plans",
-        "reason": "6 delayed / 54 in progress"
+        "reason": "6 delayed / 45 in progress"
       },
       "capex": {
         "rag": "amber",
@@ -157,11 +157,11 @@
     "plls": [
       {
         "name": "Sherif Khalifa",
-        "totalClasses": 8,
-        "totalStudents": 104,
+        "totalClasses": 9,
+        "totalStudents": 105,
         "internalStudents": 69,
-        "oeStudents": 35,
-        "oeClasses": 3,
+        "oeStudents": 36,
+        "oeClasses": 4,
         "courses": [
           {
             "name": "GE to Alstom Generator Mechanical Crossover 26-3",
@@ -211,30 +211,35 @@
             "country": "Ghana"
           },
           {
-            "title": "26-1180 - Nippon Steel Corporation - Wakayama - - - Gas Turbine - Operation - G1",
+            "title": "26-1181 - Nippon Steel Corporation - Wakayama - - - Gas Turbine -  Maintenance - G1",
             "students": 12,
             "country": "Japan"
           },
           {
-            "title": "26-1040 - ACWA - Quarayah IPP - Hajr Expansion 7HA.02 - Gas Turbine - Operation",
+            "title": "26-1159 - TPC - Talin - 2026 - Balance of Plant - Operation (GE Integrated Systems) - G1",
+            "students": 1,
+            "country": "United States"
+          },
+          {
+            "title": "26-1041 - ACWA - Quarayah IPP - Hajr Expansion 7HA.02 - Gas Turbine -  Maintenance",
             "students": 12,
             "country": "Switzerland"
           }
         ],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 7,
-          "totalStudents": 72,
-          "intClasses": 0,
-          "oeClasses": 7
+          "totalClasses": 9,
+          "totalStudents": 90,
+          "intClasses": 1,
+          "oeClasses": 8
         }
       },
       {
         "name": "Pablo Schibli",
         "totalClasses": 8,
-        "totalStudents": 99,
+        "totalStudents": 113,
         "internalStudents": 62,
-        "oeStudents": 37,
+        "oeStudents": 51,
         "oeClasses": 4,
         "courses": [
           {
@@ -272,17 +277,17 @@
         ],
         "oeCourses": [
           {
-            "title": "26-1158 - TPC - Talin - 2026 - Heat Recovery Steam Generator (HRSG) -  Operation & Maintenance (GE Engineered) - G1",
-            "students": 1,
+            "title": "26-707 - OEC - Steam Turbine - Maintenance Familiarization (GE design)",
+            "students": 15,
             "country": "United States"
           },
           {
-            "title": "26-1080 - YTL - Power Seraya - 1 x 9HA.01 SS - Steam Turbine -  Operation",
+            "title": "26-1081 - YTL - Power Seraya - 1 x 9HA.01 SS - Steam Turbine -  Maintenance",
             "students": 12,
             "country": "Singapore"
           },
           {
-            "title": "27-109 - Duke Energy - Person County - Phase 1 - ST - Steam Turbine -  Operation  - G1",
+            "title": "27-110 - Duke Energy - Person County - Phase 1 - ST - Steam Turbine -  Maintenance  - G1",
             "students": 12,
             "country": "United States"
           },
@@ -295,18 +300,18 @@
         "lookAhead30": {
           "label": "Next 30 Days",
           "totalClasses": 5,
-          "totalStudents": 52,
+          "totalStudents": 63,
           "intClasses": 0,
           "oeClasses": 5
         }
       },
       {
         "name": "Ben Smith",
-        "totalClasses": 8,
-        "totalStudents": 93,
-        "internalStudents": 45,
-        "oeStudents": 48,
-        "oeClasses": 4,
+        "totalClasses": 4,
+        "totalStudents": 50,
+        "internalStudents": 38,
+        "oeStudents": 12,
+        "oeClasses": 1,
         "courses": [
           {
             "name": "Field Basics: Retaining Rings, Wedging, Coil Winding 26-2",
@@ -331,53 +336,30 @@
             "enrollPct": 83,
             "overEnrolled": false,
             "locCat": "HLC"
-          },
-          {
-            "name": "NCCCO Signal Person & Rigger I 26-4",
-            "capacity": 8,
-            "enrolled": 7,
-            "enrollPct": 88,
-            "overEnrolled": false,
-            "locCat": "HLC"
           }
         ],
         "oeCourses": [
           {
-            "title": "26-701 - OEC - Excitation -  EX2100e Generator Excitation Maintenance (Advanced)",
-            "students": 12,
-            "country": "United States"
-          },
-          {
-            "title": "26-689 - OEC - Generator - Generator Fundamentals",
-            "students": 12,
-            "country": "United States"
-          },
-          {
-            "title": "26-1211 - TPC - Hsinta - 2026 - Electrical - Electrical Control System (ECS) Training - G3",
-            "students": 12,
-            "country": "Taiwan"
-          },
-          {
-            "title": "26-1210 - TPC - Hsinta - 2026 - Electrical - Intelligent Electronic Device (IED) IED's Protection & Control - G3",
+            "title": "26-1077 - TPC - Hsinta - - - Excitation - EX2100e Operation & Maintenance",
             "students": 12,
             "country": "Taiwan"
           }
         ],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 6,
-          "totalStudents": 64,
+          "totalClasses": 5,
+          "totalStudents": 50,
           "intClasses": 1,
-          "oeClasses": 5
+          "oeClasses": 4
         }
       },
       {
         "name": "Mohammed Nizami",
-        "totalClasses": 10,
-        "totalStudents": 103,
-        "internalStudents": 26,
-        "oeStudents": 77,
-        "oeClasses": 6,
+        "totalClasses": 6,
+        "totalStudents": 73,
+        "internalStudents": 22,
+        "oeStudents": 51,
+        "oeClasses": 4,
         "courses": [
           {
             "name": "ICS Commissioning Engineer Level 2 (Controls/Start-up) 26-3",
@@ -386,22 +368,6 @@
             "enrollPct": 83,
             "overEnrolled": false,
             "locCat": "HLC"
-          },
-          {
-            "name": "Foundation Fieldbus Advanced 26-6",
-            "capacity": 6,
-            "enrolled": 3,
-            "enrollPct": 50,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
-          {
-            "name": "GE to Alstom Emissions and Pulsation Controls 26-1",
-            "capacity": 5,
-            "enrolled": 1,
-            "enrollPct": 20,
-            "overEnrolled": false,
-            "locCat": "BLC"
           },
           {
             "name": "Entry Level GT MkVIe 26-3",
@@ -414,27 +380,17 @@
         ],
         "oeCourses": [
           {
-            "title": "26-734 - OEC - Control System - Mark VIe Intermediate with Advanced Viewer HMI",
-            "students": 18,
+            "title": "26-740 - OEC - Control System - Mark VIe Maintenance (Advanced)",
+            "students": 12,
             "country": "United States"
           },
           {
-            "title": "26-571 - OEC - Control System - Mark VIe (Aero) Operation, Maintenance & Troubleshooting",
-            "students": 8,
-            "country": "United States"
-          },
-          {
-            "title": "26-1084 - YTL - Power Seraya - 1 x 9HA.01 SS - Control System - Mark VIe Maintenance (Extended)",
+            "title": "26-1083 - YTL - Power Seraya - 1 x 9HA.01 SS - Control System - Mark VIe Distributed Control System Maintenance",
             "students": 12,
             "country": "Singapore"
           },
           {
-            "title": "26-1043 - ACWA - Quarayah IPP - Hajr Expansion 7HA.02 - Control System - Mark VIe Maintenance (Extended)",
-            "students": 12,
-            "country": "Switzerland"
-          },
-          {
-            "title": "26-1003 - Calik / TURKMENENERGO - - - KIYANLY - Control System - Mark VIe Maintenance (Extended) - GG2",
+            "title": "26-1004 - Calik / TURKMENENERGO - - - KIYANLY - Control System - Mark VIe Distributed Control System Maintenance - GG2",
             "students": 15,
             "country": "Switzerland"
           },
@@ -447,9 +403,9 @@
         "lookAhead30": {
           "label": "Next 30 Days",
           "totalClasses": 9,
-          "totalStudents": 111,
-          "intClasses": 0,
-          "oeClasses": 9
+          "totalStudents": 94,
+          "intClasses": 1,
+          "oeClasses": 8
         }
       },
       {
@@ -488,36 +444,21 @@
         "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 2,
-          "totalStudents": 17,
-          "intClasses": 2,
+          "totalClasses": 5,
+          "totalStudents": 33,
+          "intClasses": 5,
           "oeClasses": 0
         }
       },
       {
         "name": "Greg Walker",
-        "totalClasses": 4,
-        "totalStudents": 36,
+        "totalClasses": 1,
+        "totalStudents": 12,
         "internalStudents": 0,
-        "oeStudents": 36,
-        "oeClasses": 4,
+        "oeStudents": 12,
+        "oeClasses": 1,
         "courses": [],
         "oeCourses": [
-          {
-            "title": "26-547 - OEC - Gas Turbine - LM6000 Level 1 Maintenance",
-            "students": 8,
-            "country": "United States"
-          },
-          {
-            "title": "26-537 - OEC - Gas Turbine - LM2500+ Borescope Inspection",
-            "students": 8,
-            "country": "United States"
-          },
-          {
-            "title": "26-507 - OEC - Gas Turbine - LM2500 Level 1 Maintenance",
-            "students": 8,
-            "country": "United States"
-          },
           {
             "title": "26-1246 - SONELGAZ - SKIKDA - GEAT SPA - Gas Turbine - LM2500+ Aero and LM2500+ Xpress Package Operation/Familiarization",
             "students": 12,
@@ -526,9 +467,9 @@
         ],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 5,
-          "totalStudents": 34,
-          "intClasses": 1,
+          "totalClasses": 7,
+          "totalStudents": 49,
+          "intClasses": 3,
           "oeClasses": 4
         }
       },
@@ -564,20 +505,20 @@
     ]
   },
   "slide3": {
-    "totalCountries": 29,
-    "totalStudents": 285,
+    "totalCountries": 27,
+    "totalStudents": 265,
     "learningCenters": [
       {
         "name": "HLC — Houston",
         "lat": 29.7604,
         "lon": -95.3698,
-        "students": 256
+        "students": 241
       },
       {
         "name": "BLC — Birr",
         "lat": 47.36,
         "lon": 8.04,
-        "students": 16
+        "students": 15
       },
       {
         "name": "KLC — Kuwait",
@@ -589,7 +530,7 @@
     "pins": [
       {
         "country": "United States",
-        "students": 208,
+        "students": 192,
         "lat": 38.0,
         "lon": -97.0
       },
@@ -619,7 +560,7 @@
       },
       {
         "country": "China",
-        "students": 4,
+        "students": 3,
         "lat": 35.9,
         "lon": 104.2
       },
@@ -678,12 +619,6 @@
         "lon": 30.8
       },
       {
-        "country": "Germany",
-        "students": 2,
-        "lat": 51.2,
-        "lon": 10.5
-      },
-      {
         "country": "Ghana",
         "students": 2,
         "lat": 7.9,
@@ -712,12 +647,6 @@
         "students": 1,
         "lat": 38.9,
         "lon": 35.2
-      },
-      {
-        "country": "United Arab Emirates",
-        "students": 1,
-        "lat": 23.4,
-        "lon": 53.8
       },
       {
         "country": "Thailand",
@@ -764,31 +693,31 @@
     ]
   },
   "slide4": {
-    "weekStudents": 233,
-    "weekClasses": 21,
+    "weekStudents": 162,
+    "weekClasses": 14,
     "weekDelivery": [
       {
         "country": "United States",
         "lat": 38.0,
         "lon": -97.0,
-        "count": 99
+        "count": 52
       },
       {
         "country": "Switzerland",
         "lat": 46.8,
         "lon": 8.2,
-        "count": 39
-      },
-      {
-        "country": "Taiwan",
-        "lat": 23.7,
-        "lon": 121.0,
-        "count": 36
+        "count": 27
       },
       {
         "country": "Singapore",
         "lat": 1.35,
         "lon": 103.8,
+        "count": 24
+      },
+      {
+        "country": "Taiwan",
+        "lat": 23.7,
+        "lon": 121.0,
         "count": 24
       },
       {
@@ -812,41 +741,13 @@
     ]
   },
   "actionPlans": {
-    "deliveryTotal": 80,
-    "inProgress": 54,
+    "deliveryTotal": 67,
+    "inProgress": 45,
     "delayed": 6,
-    "notStarted": 20,
+    "notStarted": 16,
     "inProgressItems": [
       {
-        "title": "Standardize Internal Control Server Thin Client course",
-        "currentStatus": "On Track"
-      },
-      {
         "title": "FE Field Project and Scope Management Course",
-        "currentStatus": "In Progress"
-      },
-      {
-        "title": "Add standard labs to new frame simulations",
-        "currentStatus": "On Track"
-      },
-      {
-        "title": "Steam Turbine Controls TDI Training Program",
-        "currentStatus": "In Progress"
-      },
-      {
-        "title": "Aero Maintenance Practices Training",
-        "currentStatus": "On Track"
-      },
-      {
-        "title": "Aero Woodward Controller Training",
-        "currentStatus": "In Progress"
-      },
-      {
-        "title": "Instructor Feedback Survey for Course Logistics/Support",
-        "currentStatus": "On Track"
-      },
-      {
-        "title": "FEP Tracker KPI (WBT - OJT Assignment)",
         "currentStatus": "In Progress"
       },
       {
@@ -854,16 +755,44 @@
         "currentStatus": "On Track"
       },
       {
-        "title": "Streamline Weekly Report Process",
-        "currentStatus": "On Track"
-      },
-      {
-        "title": "FEP Cycle Time Kaizen",
-        "currentStatus": "On Track"
-      },
-      {
         "title": "Gas Turbine Fundamentals WBT Update",
         "currentStatus": "In Progress"
+      },
+      {
+        "title": "Live Outage Application usage Competency & Proficiency Training",
+        "currentStatus": "In Progress"
+      },
+      {
+        "title": "Enhance existing ELT programs to incorporate TDI topics",
+        "currentStatus": "In Progress"
+      },
+      {
+        "title": "Combined Customer Opflex Courses",
+        "currentStatus": "In Progress"
+      },
+      {
+        "title": "Develop “Combined Cycle - Simulator based Operator OJT” Customer Training",
+        "currentStatus": "In Progress"
+      },
+      {
+        "title": "Revised DLN Course for Customer Training",
+        "currentStatus": "In Progress"
+      },
+      {
+        "title": "SMAX Reports Consolidation",
+        "currentStatus": "Delayed"
+      },
+      {
+        "title": "New Pacing Process Implementation",
+        "currentStatus": "Delayed"
+      },
+      {
+        "title": "Adoption / monitoring / sustainment - FEP TDM Leader Standard Work",
+        "currentStatus": "Delayed"
+      },
+      {
+        "title": "Training Team Alignment",
+        "currentStatus": "Delayed"
       }
     ]
   },
@@ -909,12 +838,12 @@
     "modulesComplete": 17,
     "modulesTotal": 405,
     "exams": {
-      "notReceived": 172,
-      "notStarted": 10,
+      "notReceived": 170,
+      "notStarted": 12,
       "inProgress": 0,
-      "underReview": 37,
-      "approved": 3,
-      "published": 96,
+      "underReview": 36,
+      "approved": 1,
+      "published": 99,
       "total": 318
     },
     "recentlyPublished": [
@@ -973,7 +902,7 @@
       {
         "key": "pipeline",
         "title": "Course Pipeline | Status Overview",
-        "total": 348,
+        "total": 347,
         "slices": [
           {
             "label": "Published & Approved",
@@ -982,7 +911,7 @@
           },
           {
             "label": "Published without SME Approval",
-            "count": 12,
+            "count": 13,
             "color": "#EA352E"
           },
           {
@@ -997,12 +926,12 @@
           },
           {
             "label": "WIP",
-            "count": 5,
+            "count": 7,
             "color": "#14B8A6"
           },
           {
             "label": "In Backlog",
-            "count": 46,
+            "count": 42,
             "color": "#9CA3AF"
           },
           {
@@ -1024,22 +953,22 @@
           },
           {
             "label": "Internal Review Completed",
-            "count": 3,
+            "count": 1,
             "color": "#A78BFA"
           },
           {
             "label": "Not Received",
-            "count": 172,
+            "count": 170,
             "color": "#EA352E"
           },
           {
             "label": "Not Started",
-            "count": 10,
+            "count": 12,
             "color": "#EC642B"
           },
           {
             "label": "Published",
-            "count": 96,
+            "count": 99,
             "color": "#14B8A6"
           },
           {
@@ -1049,7 +978,7 @@
           },
           {
             "label": "Sent for Internal Review",
-            "count": 3,
+            "count": 2,
             "color": "#5FB3F9"
           },
           {
@@ -1086,7 +1015,7 @@
           },
           {
             "label": "Not Received",
-            "count": 43,
+            "count": 40,
             "color": "#EA352E"
           },
           {
@@ -1096,7 +1025,7 @@
           },
           {
             "label": "1. Not Received",
-            "count": 9,
+            "count": 8,
             "color": "#6B7280"
           },
           {
@@ -1106,17 +1035,22 @@
           },
           {
             "label": "3. SME Prep Completed",
-            "count": 5,
+            "count": 7,
+            "color": "#6B7280"
+          },
+          {
+            "label": "5. In Development",
+            "count": 2,
             "color": "#6B7280"
           },
           {
             "label": "6. In Review",
-            "count": 3,
+            "count": 2,
             "color": "#6B7280"
           },
           {
             "label": "7. Completed",
-            "count": 10,
+            "count": 11,
             "color": "#6B7280"
           }
         ]
