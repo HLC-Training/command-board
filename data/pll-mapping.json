@@ -18,7 +18,7 @@
     {"match": ["craft"], "pll": "harry", "source": "build.py:600"},
     {"ref": "named_overrides", "source": "build.py:604"},
     {"match": ["mkvi", "mk vi", "mark vi"], "pll": "mohammed", "source": "build.py:611"},
-    {"match": ["craft", "repairs", "repair", "iles", "compressor", "stator"], "pll": "harry", "source": "build.py:162"},
+    {"match": ["craft", "repairs", "repair", "iles", "compressor", "stator", "tenon peening", "rigger"], "pll": "harry", "source": "build.py:162"},
     {"match": ["gas turbine", " gt ", "gt-", "ha ", "7fa", "9fa", "7ha", "9ha", "eht", "frame 7", "frame 9", "osr", "combustion", "mechanical crossover"], "pll": "sherif", "source": "build.py:164"},
     {"match": ["steam turbine", "hrsg", "ccpp", "wsc", "combined cycle", "steam power", " st ", "blading"], "pll": "pablo", "source": "build.py:167"},
     {"match": ["controls", "control", "mkvi", "mk vi", "mkvie", "fieldbus", "advant", "i&c", "gic", "simulator", "site manager", "comet"], "pll": "mohammed", "source": "build.py:169"},
