@@ -1,29 +1,29 @@
 {
   "meta": {
     "specVersion": "v2.2",
-    "buildDate": "2026-12-11",
-    "weekOf": "Dec 14 – 18, 2026"
+    "buildDate": "2026-12-17",
+    "weekOf": "Dec 21 – 25, 2026"
   },
   "slide1": {
-    "weekOf": "Dec 14 – 18, 2026",
-    "weeklyTotal": 427,
-    "internalStudents": 265,
-    "oeStudents": 162,
-    "internalCourses": 20,
-    "oeCourses": 14,
+    "weekOf": "Dec 21 – 25, 2026",
+    "weeklyTotal": 151,
+    "internalStudents": 139,
+    "oeStudents": 12,
+    "internalCourses": 8,
+    "oeCourses": 1,
     "locationBreakdown": {
-      "HLC": 269,
-      "BLC": 42,
+      "HLC": 139,
+      "BLC": 0,
       "KLC": 0,
-      "Other": 116
+      "Other": 12
     },
     "safetyRag": "red",
-    "minorIncidents": 3,
-    "ragReason": "3 minor injuries (Dec 3–4) + 1 safety concern (Dec 7) — I&I rate 1.00 vs 0 plan (Nov)",
+    "minorIncidents": 0,
+    "ragReason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)",
     "safetyKPIs": {
       "liveStop": {
-        "value": 100,
-        "rag": "green"
+        "value": null,
+        "rag": "amber"
       },
       "readAcross": {
         "value": 90,
@@ -77,12 +77,12 @@
       "safety": {
         "rag": "red",
         "label": "Safety",
-        "reason": "3 minor injuries (Dec 3–4) + 1 safety concern (Dec 7) — I&I rate 1.00 vs 0 plan (Nov)"
+        "reason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)"
       },
       "actionPlans": {
         "rag": "red",
         "label": "Action Plans",
-        "reason": "6 delayed / 45 in progress"
+        "reason": "9 delayed / 43 in progress"
       },
       "capex": {
         "rag": "amber",
@@ -157,28 +157,12 @@
     "plls": [
       {
         "name": "Sherif Khalifa",
-        "totalClasses": 9,
-        "totalStudents": 105,
-        "internalStudents": 69,
-        "oeStudents": 36,
-        "oeClasses": 4,
+        "totalClasses": 2,
+        "totalStudents": 39,
+        "internalStudents": 39,
+        "oeStudents": 0,
+        "oeClasses": 0,
         "courses": [
-          {
-            "name": "GE to Alstom Generator Mechanical Crossover 26-3",
-            "capacity": 12,
-            "enrolled": 7,
-            "enrollPct": 58,
-            "overEnrolled": false,
-            "locCat": "BLC"
-          },
-          {
-            "name": "HA FE Tasks & Tools - Combustion Inspection / ITS Rollout & TRACC Scan Alignment 26-5",
-            "capacity": 9,
-            "enrolled": 8,
-            "enrollPct": 89,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
           {
             "name": "Entry Level Gas Turbine 26-3",
             "capacity": 18,
@@ -194,78 +178,25 @@
             "enrollPct": 111,
             "overEnrolled": true,
             "locCat": "HLC"
-          },
-          {
-            "name": "Entry Level Gas Turbine TDI 26-1",
-            "capacity": 18,
-            "enrolled": 15,
-            "enrollPct": 83,
-            "overEnrolled": false,
-            "locCat": "HLC"
           }
         ],
-        "oeCourses": [
-          {
-            "title": "26-1222 - Volta River Authority - Kpone - GT11N2 - Gas Turbine - Operation - G1",
-            "students": 11,
-            "country": "Ghana"
-          },
-          {
-            "title": "26-1181 - Nippon Steel Corporation - Wakayama - - - Gas Turbine -  Maintenance - G1",
-            "students": 12,
-            "country": "Japan"
-          },
-          {
-            "title": "26-1159 - TPC - Talin - 2026 - Balance of Plant - Operation (GE Integrated Systems) - G1",
-            "students": 1,
-            "country": "United States"
-          },
-          {
-            "title": "26-1041 - ACWA - Quarayah IPP - Hajr Expansion 7HA.02 - Gas Turbine -  Maintenance",
-            "students": 12,
-            "country": "Switzerland"
-          }
-        ],
+        "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 9,
-          "totalStudents": 90,
-          "intClasses": 1,
+          "totalClasses": 11,
+          "totalStudents": 115,
+          "intClasses": 3,
           "oeClasses": 8
         }
       },
       {
         "name": "Pablo Schibli",
-        "totalClasses": 8,
-        "totalStudents": 113,
-        "internalStudents": 62,
-        "oeStudents": 51,
-        "oeClasses": 4,
+        "totalClasses": 2,
+        "totalStudents": 36,
+        "internalStudents": 24,
+        "oeStudents": 12,
+        "oeClasses": 1,
         "courses": [
-          {
-            "name": "Steam Turbine Controls 26-2",
-            "capacity": 12,
-            "enrolled": 7,
-            "enrollPct": 58,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
-          {
-            "name": "GE Steam Turbine to Alstom Steam Turbine (ST mechanical x-over) 26-3",
-            "capacity": 10,
-            "enrolled": 8,
-            "enrollPct": 80,
-            "overEnrolled": false,
-            "locCat": "BLC"
-          },
-          {
-            "name": "Entry Level Steam Turbine 26-2",
-            "capacity": 18,
-            "enrolled": 23,
-            "enrollPct": 128,
-            "overEnrolled": true,
-            "locCat": "HLC"
-          },
           {
             "name": "Entry Level Steam Turbine 26-3",
             "capacity": 18,
@@ -277,21 +208,6 @@
         ],
         "oeCourses": [
           {
-            "title": "26-707 - OEC - Steam Turbine - Maintenance Familiarization (GE design)",
-            "students": 15,
-            "country": "United States"
-          },
-          {
-            "title": "26-1081 - YTL - Power Seraya - 1 x 9HA.01 SS - Steam Turbine -  Maintenance",
-            "students": 12,
-            "country": "Singapore"
-          },
-          {
-            "title": "27-110 - Duke Energy - Person County - Phase 1 - ST - Steam Turbine -  Maintenance  - G1",
-            "students": 12,
-            "country": "United States"
-          },
-          {
             "title": "26-174 - TPC - Hsinta - - - Combined Cycle Fundamentals / extended - G1",
             "students": 12,
             "country": "Taiwan"
@@ -299,28 +215,20 @@
         ],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 5,
-          "totalStudents": 63,
+          "totalClasses": 3,
+          "totalStudents": 36,
           "intClasses": 0,
-          "oeClasses": 5
+          "oeClasses": 3
         }
       },
       {
         "name": "Ben Smith",
-        "totalClasses": 4,
-        "totalStudents": 50,
-        "internalStudents": 38,
-        "oeStudents": 12,
-        "oeClasses": 1,
+        "totalClasses": 2,
+        "totalStudents": 26,
+        "internalStudents": 26,
+        "oeStudents": 0,
+        "oeClasses": 0,
         "courses": [
-          {
-            "name": "Field Basics: Retaining Rings, Wedging, Coil Winding 26-2",
-            "capacity": 12,
-            "enrolled": 12,
-            "enrollPct": 100,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
           {
             "name": "Generator Specialist Training 26-2",
             "capacity": 12,
@@ -338,37 +246,23 @@
             "locCat": "HLC"
           }
         ],
-        "oeCourses": [
-          {
-            "title": "26-1077 - TPC - Hsinta - - - Excitation - EX2100e Operation & Maintenance",
-            "students": 12,
-            "country": "Taiwan"
-          }
-        ],
+        "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
           "totalClasses": 5,
-          "totalStudents": 50,
-          "intClasses": 1,
-          "oeClasses": 4
+          "totalStudents": 47,
+          "intClasses": 2,
+          "oeClasses": 3
         }
       },
       {
         "name": "Mohammed Nizami",
-        "totalClasses": 6,
-        "totalStudents": 73,
-        "internalStudents": 22,
-        "oeStudents": 51,
-        "oeClasses": 4,
+        "totalClasses": 1,
+        "totalStudents": 17,
+        "internalStudents": 17,
+        "oeStudents": 0,
+        "oeClasses": 0,
         "courses": [
-          {
-            "name": "ICS Commissioning Engineer Level 2 (Controls/Start-up) 26-3",
-            "capacity": 6,
-            "enrolled": 5,
-            "enrollPct": 83,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
           {
             "name": "Entry Level GT MkVIe 26-3",
             "capacity": 16,
@@ -378,52 +272,23 @@
             "locCat": "HLC"
           }
         ],
-        "oeCourses": [
-          {
-            "title": "26-740 - OEC - Control System - Mark VIe Maintenance (Advanced)",
-            "students": 12,
-            "country": "United States"
-          },
-          {
-            "title": "26-1083 - YTL - Power Seraya - 1 x 9HA.01 SS - Control System - Mark VIe Distributed Control System Maintenance",
-            "students": 12,
-            "country": "Singapore"
-          },
-          {
-            "title": "26-1004 - Calik / TURKMENENERGO - - - KIYANLY - Control System - Mark VIe Distributed Control System Maintenance - GG2",
-            "students": 15,
-            "country": "Switzerland"
-          },
-          {
-            "title": "26-105 - Venture Global LNG - VGL Calcasieu Pass 2 - Ph 1 - Control System - Mark VIe Maintenance (Extended)",
-            "students": 12,
-            "country": "United States"
-          }
-        ],
+        "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 9,
-          "totalStudents": 94,
-          "intClasses": 1,
-          "oeClasses": 8
+          "totalClasses": 11,
+          "totalStudents": 97,
+          "intClasses": 4,
+          "oeClasses": 7
         }
       },
       {
         "name": "Harry Hanson",
-        "totalClasses": 5,
-        "totalStudents": 56,
-        "internalStudents": 56,
+        "totalClasses": 1,
+        "totalStudents": 15,
+        "internalStudents": 15,
         "oeStudents": 0,
         "oeClasses": 0,
         "courses": [
-          {
-            "name": "Radial Tenon Peening Qualification and OJT 26-2",
-            "capacity": 8,
-            "enrolled": 5,
-            "enrollPct": 62,
-            "overEnrolled": false,
-            "locCat": "HLC"
-          },
           {
             "name": "Entry Level Generator Repairs Accelerated 26-3",
             "capacity": 24,
@@ -431,62 +296,32 @@
             "enrollPct": 62,
             "overEnrolled": false,
             "locCat": "HLC"
-          },
-          {
-            "name": "Craft Intermediate Level GT 26-10",
-            "capacity": 12,
-            "enrolled": 9,
-            "enrollPct": 75,
-            "overEnrolled": false,
-            "locCat": "Other"
-          },
-          {
-            "name": "Craft Entry Level GT Accelerated 26-9",
-            "capacity": 20,
-            "enrolled": 26,
-            "enrollPct": 130,
-            "overEnrolled": true,
-            "locCat": "HLC"
-          },
-          {
-            "name": "NCCCO Rigger II 26-4",
-            "capacity": 8,
-            "enrolled": 1,
-            "enrollPct": 12,
-            "overEnrolled": false,
-            "locCat": "HLC"
           }
         ],
         "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 5,
-          "totalStudents": 33,
-          "intClasses": 5,
+          "totalClasses": 10,
+          "totalStudents": 66,
+          "intClasses": 10,
           "oeClasses": 0
         }
       },
       {
         "name": "Greg Walker",
-        "totalClasses": 1,
-        "totalStudents": 12,
+        "totalClasses": 0,
+        "totalStudents": 0,
         "internalStudents": 0,
-        "oeStudents": 12,
-        "oeClasses": 1,
+        "oeStudents": 0,
+        "oeClasses": 0,
         "courses": [],
-        "oeCourses": [
-          {
-            "title": "26-1246 - SONELGAZ - SKIKDA - GEAT SPA - Gas Turbine - LM2500+ Aero and LM2500+ Xpress Package Operation/Familiarization",
-            "students": 12,
-            "country": "Algeria"
-          }
-        ],
+        "oeCourses": [],
         "lookAhead30": {
           "label": "Next 30 Days",
-          "totalClasses": 7,
-          "totalStudents": 49,
-          "intClasses": 3,
-          "oeClasses": 4
+          "totalClasses": 12,
+          "totalStudents": 92,
+          "intClasses": 5,
+          "oeClasses": 7
         }
       },
       {
@@ -521,20 +356,20 @@
     ]
   },
   "slide3": {
-    "totalCountries": 27,
-    "totalStudents": 265,
+    "totalCountries": 14,
+    "totalStudents": 139,
     "learningCenters": [
       {
         "name": "HLC — Houston",
         "lat": 29.7604,
         "lon": -95.3698,
-        "students": 241
+        "students": 139
       },
       {
         "name": "BLC — Birr",
         "lat": 47.36,
         "lon": 8.04,
-        "students": 15
+        "students": 0
       },
       {
         "name": "KLC — Kuwait",
@@ -546,45 +381,21 @@
     "pins": [
       {
         "country": "United States",
-        "students": 192,
+        "students": 105,
         "lat": 38.0,
         "lon": -97.0
       },
       {
         "country": "Mexico",
-        "students": 16,
+        "students": 13,
         "lat": 23.6,
         "lon": -102.6
       },
       {
         "country": "Spain",
-        "students": 10,
+        "students": 5,
         "lat": 40.5,
         "lon": -3.7
-      },
-      {
-        "country": "United Kingdom",
-        "students": 5,
-        "lat": 55.4,
-        "lon": -3.4
-      },
-      {
-        "country": "Canada",
-        "students": 4,
-        "lat": 56.1,
-        "lon": -106.3
-      },
-      {
-        "country": "China",
-        "students": 3,
-        "lat": 35.9,
-        "lon": 104.2
-      },
-      {
-        "country": "Poland",
-        "students": 3,
-        "lat": 51.9,
-        "lon": 19.1
       },
       {
         "country": "Algeria",
@@ -593,40 +404,10 @@
         "lon": 3.0
       },
       {
-        "country": "Italy",
-        "students": 3,
-        "lat": 41.9,
-        "lon": 12.6
-      },
-      {
-        "country": "Croatia",
-        "students": 3,
-        "lat": 45.1,
-        "lon": 15.2
-      },
-      {
-        "country": "Indonesia",
+        "country": "Poland",
         "students": 2,
-        "lat": -0.8,
-        "lon": 113.9
-      },
-      {
-        "country": "South Korea",
-        "students": 2,
-        "lat": 35.9,
-        "lon": 127.8
-      },
-      {
-        "country": "Malaysia",
-        "students": 2,
-        "lat": 4.2,
-        "lon": 108.0
-      },
-      {
-        "country": "Greece",
-        "students": 2,
-        "lat": 39.1,
-        "lon": 21.8
+        "lat": 51.9,
+        "lon": 19.1
       },
       {
         "country": "Egypt",
@@ -641,64 +422,40 @@
         "lon": -1.0
       },
       {
-        "country": "India",
-        "students": 1,
-        "lat": 20.6,
-        "lon": 79.0
-      },
-      {
-        "country": "Vietnam",
-        "students": 1,
-        "lat": 14.1,
-        "lon": 108.3
-      },
-      {
-        "country": "Taiwan",
-        "students": 1,
-        "lat": 23.7,
-        "lon": 121.0
-      },
-      {
-        "country": "Turkey",
-        "students": 1,
-        "lat": 38.9,
-        "lon": 35.2
-      },
-      {
-        "country": "Thailand",
-        "students": 1,
-        "lat": 15.9,
-        "lon": 101.0
-      },
-      {
-        "country": "Australia",
-        "students": 1,
-        "lat": -25.3,
-        "lon": 133.8
-      },
-      {
-        "country": "Singapore",
-        "students": 1,
-        "lat": 1.35,
-        "lon": 103.8
-      },
-      {
-        "country": "Romania",
-        "students": 1,
-        "lat": 45.9,
-        "lon": 24.9
-      },
-      {
-        "country": "France",
-        "students": 1,
-        "lat": 46.2,
-        "lon": 2.2
-      },
-      {
         "country": "Saudi Arabia",
         "students": 1,
         "lat": 24.0,
         "lon": 45.0
+      },
+      {
+        "country": "Indonesia",
+        "students": 1,
+        "lat": -0.8,
+        "lon": 113.9
+      },
+      {
+        "country": "Greece",
+        "students": 1,
+        "lat": 39.1,
+        "lon": 21.8
+      },
+      {
+        "country": "Canada",
+        "students": 1,
+        "lat": 56.1,
+        "lon": -106.3
+      },
+      {
+        "country": "South Korea",
+        "students": 1,
+        "lat": 35.9,
+        "lon": 127.8
+      },
+      {
+        "country": "Italy",
+        "students": 1,
+        "lat": 41.9,
+        "lon": 12.6
       },
       {
         "country": "Peru",
@@ -709,58 +466,22 @@
     ]
   },
   "slide4": {
-    "weekStudents": 162,
-    "weekClasses": 14,
+    "weekStudents": 12,
+    "weekClasses": 1,
     "weekDelivery": [
-      {
-        "country": "United States",
-        "lat": 38.0,
-        "lon": -97.0,
-        "count": 52
-      },
-      {
-        "country": "Switzerland",
-        "lat": 46.8,
-        "lon": 8.2,
-        "count": 27
-      },
-      {
-        "country": "Singapore",
-        "lat": 1.35,
-        "lon": 103.8,
-        "count": 24
-      },
       {
         "country": "Taiwan",
         "lat": 23.7,
         "lon": 121.0,
-        "count": 24
-      },
-      {
-        "country": "Algeria",
-        "lat": 28.0,
-        "lon": 3.0,
         "count": 12
-      },
-      {
-        "country": "Japan",
-        "lat": 36.2,
-        "lon": 138.3,
-        "count": 12
-      },
-      {
-        "country": "Ghana",
-        "lat": 7.9,
-        "lon": -1.0,
-        "count": 11
       }
     ]
   },
   "actionPlans": {
-    "deliveryTotal": 67,
-    "inProgress": 45,
-    "delayed": 6,
-    "notStarted": 16,
+    "deliveryTotal": 66,
+    "inProgress": 43,
+    "delayed": 9,
+    "notStarted": 14,
     "inProgressItems": [
       {
         "title": "FE Field Project and Scope Management Course",
@@ -780,14 +501,10 @@
       },
       {
         "title": "Enhance existing ELT programs to incorporate TDI topics",
-        "currentStatus": "In Progress"
+        "currentStatus": "At Risk"
       },
       {
         "title": "Combined Customer Opflex Courses",
-        "currentStatus": "In Progress"
-      },
-      {
-        "title": "Develop “Combined Cycle - Simulator based Operator OJT” Customer Training",
         "currentStatus": "In Progress"
       },
       {
@@ -809,6 +526,10 @@
       {
         "title": "Training Team Alignment",
         "currentStatus": "Delayed"
+      },
+      {
+        "title": "Build Integrated Finance Pacing Dashboard",
+        "currentStatus": "In Progress"
       }
     ]
   },
@@ -854,13 +575,13 @@
     "modulesComplete": 17,
     "modulesTotal": 405,
     "exams": {
-      "notReceived": 170,
-      "notStarted": 12,
+      "notReceived": 163,
+      "notStarted": 17,
       "inProgress": 0,
       "underReview": 36,
       "approved": 1,
       "published": 99,
-      "total": 318
+      "total": 316
     },
     "recentlyPublished": [
       {
@@ -918,11 +639,11 @@
       {
         "key": "pipeline",
         "title": "Course Pipeline | Status Overview",
-        "total": 347,
+        "total": 346,
         "slices": [
           {
             "label": "Published & Approved",
-            "count": 62,
+            "count": 63,
             "color": "#1061C3"
           },
           {
@@ -942,17 +663,17 @@
           },
           {
             "label": "WIP",
-            "count": 7,
+            "count": 6,
             "color": "#14B8A6"
           },
           {
             "label": "In Backlog",
-            "count": 42,
+            "count": 43,
             "color": "#9CA3AF"
           },
           {
             "label": "Material not Received",
-            "count": 223,
+            "count": 221,
             "color": "#EC642B"
           }
         ]
@@ -960,7 +681,7 @@
       {
         "key": "exams",
         "title": "All Exams by Status",
-        "total": 318,
+        "total": 316,
         "slices": [
           {
             "label": "In Progress",
@@ -974,12 +695,12 @@
           },
           {
             "label": "Not Received",
-            "count": 170,
+            "count": 163,
             "color": "#EA352E"
           },
           {
             "label": "Not Started",
-            "count": 12,
+            "count": 17,
             "color": "#EC642B"
           },
           {
@@ -1083,7 +804,7 @@
       "filled": 0,
       "reqNumber": "26-2710",
       "link": "https://www.fieldcore.com/careers/jobs/?p=job/ojjFAfwB&nl=1",
-      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpAQAAAAAR+TCXAAABu0lEQVR4nJWUwWrbQBCG/40E65PlHg2brCFPkJsCBemY58gL1G4vPlmrnHyp1Rdo+xw5VYbA+pYnKEhZgY6N7IsElqbX1GkYMrfhX4aZb/5ZQXgR6Rn+idO0FKK6Q3W3m6XCf6WepB61GHdqDARUcI+Rxmq/85tFReI/6qu0TBK1ksUb6kmqDR4O67fUl+GoPQY5ROsycoap3ItRnSzd1xiNmHFtaCIc7LnLkdCRbSPNVdAqYXVmPa4NzKU1jzZZYt9xnOEMFKQboOaSHRCBLVYhBNUfcpbz9Km79O6vJx0+xYr1xkVUAMWt/J01LLqqEX0yAsX6bMcN6E/Jes83l8VWiF/sumkIPQPK8uMYxNBAsbBugB6gNyw60Aa0AVbhEaHmOFe3smxydcirleQv5ec9IIsfj/pLyqLrP8uP+w60PL+IHliLJguMo9p0FfF+7lNrg1gBzrA9+/UfAci+yUeI+KUQORN5jXWDZNGVQvTP2y64nn0LWXQetZ7O69RivuUGhDMhDdLbAAj5GwTKyVX/FHrNmt8gALHW2bqfSO5S4KilISwQORNxrvN7AfddzpKb6dBxlcV7fv6/RErI0A8AwLIAAAAASUVORK5CYII="
+      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpAQAAAAAR+TCXAAABuUlEQVR4nJVUMW7bQBCc4wk4VaSRWgYJ5AXqaIAA2fkF+UA+EEmVKpG0G1eSXpAX5APqGIAIWSUvMECZB6iMGDUngMdNm8gOVtlusIPF3NzuCMIflTv4qy7hXgg8QD/UQS5Gr7oXUJKxaXJnl6VHDUdGnujZuc3qiMQb3ddwqwKE5b+6F9Db7R1E15DTQv5M+vSpEcSSrRhji4M3150IGDKIqHHDNoNPRBkzWefCP9aWjM5ZN0aY3+svlRT3E1FoVsYQyk0BzzRuyMqwzo8JlL+oI9Tsd2O+w6+pXYeHF9VzMtquatzYz9REVJKRgd4r/M7AReMqn9OMmWoo8bsiOO3YrTuIu1t/Y9MlPqVXWKfgmTaLIQpOs4PtmdLx7XDuaTnhVzTGR0VOHaAu2a1bfB19DkVnypXiJo+0+PahzaN3359Phn1gO0AeQ6RFP4s5n9GuY6SVPKqedwPtEYDqUwPELUcmosYzDWI5hKzPeyH8BYIVsAXrsySj3bqVT5jVfBTkiX2BHabPjromZOQak40XrcD57ACwN3jf7fRjwV8KmX5Osqv8AfzBirFGfb6ZlifiEkn8T/L/BgfyyHCIeShAAAAAAElFTkSuQmCC"
     },
     {
       "jobTitle": "Gas & Steam Turbine Controls Instructor",
@@ -1093,8 +814,8 @@
       "posted": 1,
       "filled": 0,
       "reqNumber": "26-2604",
-      "link": "http://app.jobvite.com/m?3vG8xnwI",
-      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF0AAABdAQAAAADvClduAAABVElEQVR4nI1UMU7DQBAc+yKFBieUlgK2xAvorjt3PIQPJFRUxEeP4w/wl0vlfALpwllKa3dnyb6lQ0SChe1WO9qdndm7iPAVQ4xvcZbAAk6brJKA/B0WC/JpUFMJCmBg0MVpebAP5rhkYUD6IWf1j5XzpIaoeBgceaeNqyQFboUpusDlE4Ao5roREXVzKhWRZ7q19ZADswT5ruC4BWXXykJmHcutHG6vtOib6YbjZjfNuPBCG8dxwxj5rDeulBkriHi9b9+KFYAX1oVIvzvKcZg46+F0s1o0VErB6paGu9Mj2mekW043qlTWk9Nm5M4Sdmtcb7LeC25TUKnGtRRBsp7CJlIErNbAhoMRkSshgrIJJ+8xiqZOAYPo/rhe6htRKssNjaGLaVFY7HNidIsBYOuvd42o/nhZbb0HFZazHo78mMypk+OW1Q1wO09Bsi5E//uRPgGTVqs9XYCF/gAAAABJRU5ErkJggg=="
+      "link": "https://wd5.myworkday.com/gevernova/d/inst/15$392530/9925$279666.htmld",
+      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHUAAAB1AQAAAABYf5MRAAACAklEQVR4nJVVO47bMBQcigGYJpJbA3SYLvV2DBBA7nyO3QvEmypNLLHbSnYukJzDqWRgAW/nEwSQTQFGqpWdhgJovbSbH8i87oGDh5n3GTLC0+gT/Bq/52gAW+WYa3VygA7iLbkmq/2t4+RoCOITmCkvPvDRbpxgP/rL+5+5nIvJ0Lcfp/94fxrPALQv+mMiiL5G4GHJeWg1aFlE8b+w58cK9ytssylLwnwUAefdJPv++lpQRP9tB2REVPNO2DKCT5XLa9auRPOpBqvD881qZRygAS0X4fr8sbiUopkL1YljWG9yMesGm/wlWrbuh4j5rkQ71y27G2ez9hzG88MGEPKsG7bGl7Bev8iRCn6qeaUlc8H6LXp+wHgEALwK74+HkNmWyPm5UMtgfVjjUJA9ETcOafi+fCpUJ3infeFkBN6W2hfO3xI3DllYr1wIkc1erXqJnX0f1kumJrNVg+CdlrdhvWSID1oZomWMnyRIN5eR+PbI2ncz3oX5NIw8BBknoRWF+TSp9ikUbT3QzGP8bYtUWENUQUb0E6c36nD1Fv3+gPYmvM8yo83y7lJkSHMb9kM0gO20ZCRTbbuI+yWHzw+2e7g/C6QRfljqJtW2FLwEj6gPAKweD1eycD58jwkAeSO4qdtltt9Pw/iiBvpJCfmj5nH9aVhtu1x1iPA39p//40/qH/XGE0gWDAAAAABJRU5ErkJggg=="
     },
     {
       "jobTitle": "Generator Specialist Instructor",
@@ -1104,8 +825,8 @@
       "posted": 1,
       "filled": 0,
       "reqNumber": "26-2607",
-      "link": "https://www.fieldcore.com/careers/jobs/?p=job%2FodTuAfwU",
-      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpAQAAAAAR+TCXAAABw0lEQVR4nJWUQWrbUBCGZ/QE8sZVsjS8IENP4J0KAmnnc7QXqO2VV5LVbrpJ5FwgvUa9qgwCCbrICQxS9cDLSPFGIpIm29RpmfTtfuZnmPf9wyDBixdq8Mc7lwVivxypL9k0RP1V9UwKasSmdcbrxKScM0PoFRdGvsgcwr9UX8tljWGT/Kt6JmkuI895izmIwdypRZYjseYeR8L0youZqnHKmS2ivgIHMiegjjOrEOU2K+pGhTwNaab6J7dEU2Ks2M6Psw7ginb767VkO4/n6q61NHAg4+KGHMAikr4rKoM2rNnofFtUIDEVjFmzolpcfmutOBl73Mx6/zA/nCr1oAH+dLl9FqtWbGCyseFzwKKD79Gh+HDU7uE2ZOPuf7fTbXY12B2xnIGilOqUKkMClBwNgLa4XuvQJr7BJlhUxnttP7lxnduG/aAIljk2CsP8o+dwM5c3brewrcHoMObi1uBxr8Dow1onnrMMCDBO0RRDy3HWiyl0Yy95+vFrCywNQc1R7PJTBIuMPwWhB/69vJsdNONNR2YLuDQdH/hFAuhXNg2t+hpzpwBKarp3blkZ1gAs5x5Hx1U7uayTE3Ho8H8u/zOKM8kG64TRhQAAAABJRU5ErkJggg=="
+      "link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Generator-Specialist-Instructor_26-2886-1",
+      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI0AAACNAQAAAACiJcQIAAACuklEQVR4nJ1WsY7UShCs2TlpLsFeQqQBr8QHILI5CWmWiP+4H3j2kbzI6yUiwQsfwP0H2ayE5IvJT5p9s9Kl441saex+ORyoF4etblVPd1W5BeGnb1z8HAEeCcEDvlbUd7pGmA1geIULSYNcmNXXtT/h6r2j+dGsRxBDY2hLgVzRu9APPuMiAjji7ipf+1ulaf37rEdCGuPxhAuYafmHrF9apSGVVsP63OnNQDO31UlcPrwYu3aUm3+7fC0WXEQiCj0lWJ+ZVBHRwEQ8fti/uR2R7VfXwJOrqVozEVNtdU6htXJGEW2I3Dc+LEecgOu7Z+/d8cvHZ0vuOvRJyXj3RnyTjZri61XluMPZDWlDWrjQU7HjrwMhWg+VMiDvUuXkjjlVpMppWF9anQ9eOC+4haHvitlqMYSowtYhZxZeIBsPN8A/7/yP/hJKH5l7XExLJZdj93S7/5RDDN/ZJPfVEFoU0chdl4QD+40+s6HvQlQora4RuFxFKoEMvoaMpmghuZQDRRuIdG0DORntGdaRjVO1BsbpBvp2xDWXq9ONwmccoWSjDo1CzuTqQi73L5sxLPfP27H4b78irh5ptmkzUD+E1urSEJuroYXOlK86CJdqq7mUQyAKEVp0qFXoneZOFTQbXyqaVcpJNhbswpTZVCrZQM4Wwkm+kMlRa5PoPFTKbNFz7XESm6PYvmxGlGYF3DdsQ24MRUhyIRqaVbHlT7XT1VBE6I3TlWOb1YWmSuaXekeHV28fXuD4hNtqgtWwRe90bVPldM23R0OtAYCNO0ePC513h+DkbIPY3EfrBVcdByGwW/vP49R/XJ1GZGf8kUOrQrQehqI9w5Abk6pOzpDkZAvZnnN1ZEbDoH93f2N9ecad4wUForAlQBGXqwg0EHVJONkoXYKvDg/4nGjX6cykfGA7gPjb6/F/S82JDIOGweAAAAAASUVORK5CYII="
     },
     {
       "jobTitle": "Excitation Instructor",
@@ -1115,8 +836,8 @@
       "posted": 1,
       "filled": 0,
       "reqNumber": "26-2722",
-      "link": "https://www.fieldcore.com/careers/jobs/?p=job%2FoJgGAfwZ&__jvst=Job+Board&__jvsd=Email&nl=1",
-      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIEAAACBAQAAAADP2+T9AAACc0lEQVR4nJ1WMW7bQBCc4xE4pbBolQZOIAHnA+pYCKCquPQb4g9EUho3kUi5F60P6A/poo4GDFCdX2DghBOQ0qQqEiC5qRMLwSZbLnYwt7uzgxOE3yNx8GecyRyEaOe1mPWG8d5NhHuu5n1GUiXXL42XPa9C45HhoZBMDnNgVQeLekzifM3ZTHp/XSgreuYvNe8yMt29erNhF7l81DIDECwzO983gpioVvRAk9ybYDs6liJgoUBENs38MpPryCeimIWyMZpZpWeV8XIZg4dyr4iEuJVez3/7gOmP4DOLq0GoBWEBKnMj2C9Myaa5X2ayi2SZ81COLkVwCp8vlq/zvUZ95M3QUm5muU2zRlRAZHlcWNXXlxi+TdwvN810r3lbvlpHbTuhQe4PduoSzEs5kpCD8lCEwL4tdw2vL4MI01AWkd8pGSvJ7EvsKEmxrc0prLuax+Xob567Hek7ddzCfVS8yTs/nRFoctwkmD5RmY25V/mCu5e2vRlvyE0mTK62G+nNTsahKXsGYPaFTX6E0qd90A+DPpiKarxMJmREBS/3i5A3edBaURHaWOlFpKF4OoQBjFfpJdkksyn5vC37nZIx5KynL+6Hhx7Xo76WY+yN2LVJqr0dz7Fh48gAdq1soYCIOQ3bwS/zRlTNkhqEXN9YRwZKFsp2EaCYvoFTPe6HbVy3g8xg9A/euw51H3oRyo65ZecghIZ6nirzkOGRqUNXUn0odx+PCBYK0+9MzSOZyPjFlvnPy/rVqXlbdgFg9an1oAtgdst0NgDo1/CyXHhIb3hcsFRRByogicxCMdXbit7xoRr61DpPvjPi6VD819/mF9tCM0RbjSyBAAAAAElFTkSuQmCC"
+      "link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Excitation-Instructor_26-2722-1",
+      "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIEAAACBAQAAAADP2+T9AAACb0lEQVR4nJ1WvY6bQBD+lkVaNwd3qXIKd1jyE7iDKBLuXOYZ8gb2VZciZ0h68Oukw5IV3PkJoixZJJcBVyABk/pyTjTKlKP5NPN987MrCM8tsfCnXfCUQuB8KMVk2IR2IuxLMS89ktrhfu5tGnxWvUuah0KyqIAqm8xiTElcjrno+eDKOhrqw79inpkNAG4rAG8bnLgoC5tcWp2ftRrHvSAmahATXC32tDilczRiykKBiPQqMpT7Y+QTUcxCmRhEubcKPLegGDyUdUtUXgen+Ch/hTYCZpfRhLPNQjvznSw0VM/jZYi0aP1U+dTCLQyvQi8R3uq4M80gXFl3POVhGpJpQFmBFWQcSGaubXf7U9kUmpuiqw9MXtpRZox8ymVGflbwckFvWsra/inQoujXLVMN/1qVpaseDrNhrdwlc6J6ByZrKY36da4dxZyo/inyAEkFEcFRTA1PVlckbZ88lg8H2TQes0JBZlRUw3MJADNXhV14k4sU+2ZBdcDrl+VBgR5NrKIYd1lR8e6GrI9ANyStSLsWHY+XVTnKxMdICBkHd8Jl79faPnf7TdGfd/t1y+R1e3/snchrwgrR7G7C3BSNAJvcW6GHkk3OVF6OyljqlLS2M0e2ZF/sDhTqK7c/H7qY2y9AhaOabiHToHIOPA1hUnii8NYtHGgEPm/micjEUQ/lx4EZwdtKaIAy0k+RRiTTiLdftqSurIEv3/zxrX7zkTeHFpIFtjt/DMokG6y/xLzIBQArDK+61z/eVuv300/cF1aK5SnudtYR2ZJ951tKIw3IMTCp4ilvDWJSia9+Qt9vsnfngPdzEP/1t/kNt5c0zk369mkAAAAASUVORK5CYII="
     },
     {
       "jobTitle": "Gas Turbine Instructor",
