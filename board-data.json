@@ -22,8 +22,8 @@
     "ragReason": "0 incidents this week — I&I rate 1.00 vs 0 plan (Nov)",
     "safetyKPIs": {
       "liveStop": {
-        "value": null,
-        "rag": "amber"
+        "value": 100,
+        "rag": "green"
       },
       "readAcross": {
         "value": 90,
